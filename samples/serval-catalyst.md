@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Catalyst documentation for Serval
-parent: Portfolio
+parent: Ted Prodromou Portfolio
 nav_order: 2
 ---
 # Catalyst documentation for Serval

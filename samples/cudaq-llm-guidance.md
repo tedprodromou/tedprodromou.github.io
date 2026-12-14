@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Improving LLM guidance for CUDA-Q
-parent: Portfolio
+parent: Ted Prodromou Portfolio
 nav_order: 1
 ---
 # Improving LLM guidance for CUDA-Q

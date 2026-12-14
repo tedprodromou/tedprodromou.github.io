@@ -1,7 +1,7 @@
 ---
 layout: default
 title: ICANN applications for Charleston Road Registry
-parent: Portfolio
+parent: Ted Prodromou Portfolio
 nav_order: 3
 ---
 # ICANN top-level domain applications for Charleston Road Registry
