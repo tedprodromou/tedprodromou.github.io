@@ -7,11 +7,10 @@ has_toc: false
 permalink: /
 description: Portfolio of Ted Prodromou, a technical documentation leader with more than 20 years of experience at Google and Meta.
 image:
-  path: /assets/images/ted-balloon-flight.jpg
-  alt: Ted smiling under a hot air balloon burner in flight
-# Link previews: the bio photo is portrait, so use the square thumbnail card
+  path: /assets/images/ted-share-card.jpg
+  alt: "Ted Prodromou, technical documentation leader with 20+ years at Google and Meta. See writing samples at tedprodromou.github.io"
 twitter:
-  card: summary
+  card: summary_large_image
 ---
 # Portfolio
 
