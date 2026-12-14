@@ -13,7 +13,7 @@ San Francisco, CA 94110 • [ted.h.prodromou@gmail.com](mailto:ted.h.prodromou@g
 
 ## Summary
 
-Documentation and developer support leader with over 20 years experience across Meta, Google, and Postini. Managed an internal developer support team at Meta, led security documentation for an organization of 3000+ security engineers, created a writing guide adopted by thousands of Meta engineers, and ran over 30 docathons in a program that grew to over 100 docathons a year. Most recently refreshed admin docs for the Serval AI IT platform, using Mintlify and Claude Code to create docs-as-code GitHub documentation.
+Documentation and developer support leader with over 20 years experience across Meta, Google, and Postini (acquired by Google). Managed an internal developer support team at Meta, led security documentation for an organization of 3000+ security engineers, created a writing guide adopted by thousands of Meta engineers, and ran over 30 docathons in a program that grew to over 100 docathons a year. Most recently refreshed admin docs for the Serval AI IT platform, using Mintlify and Claude Code to create docs-as-code GitHub documentation.
 
 ## Experience
 

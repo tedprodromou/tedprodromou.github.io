@@ -5,6 +5,10 @@ nav_order: 1
 has_children: true
 has_toc: false
 permalink: /
+description: Portfolio of Ted Prodromou, a technical documentation leader with more than 20 years of experience at Google and Meta.
+image:
+  path: /assets/images/ted-balloon-flight.jpg
+  alt: Ted smiling under a hot air balloon burner in flight
 ---
 # Portfolio
 

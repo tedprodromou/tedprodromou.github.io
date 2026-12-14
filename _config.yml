@@ -1,8 +1,14 @@
 title: Ted Prodromou
 description: Portfolio
+url: https://tedprodromou.github.io
 remote_theme: just-the-docs/just-the-docs@v0.10.0
 plugins:
   - jekyll-remote-theme
+  - jekyll-seo-tag
+
+# Link previews: the bio photo is portrait, so use the square thumbnail card
+twitter:
+  card: summary
 
 search_enabled: true
 aux_links:
