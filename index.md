@@ -9,6 +9,9 @@ description: Portfolio of Ted Prodromou, a technical documentation leader with m
 image:
   path: /assets/images/ted-balloon-flight.jpg
   alt: Ted smiling under a hot air balloon burner in flight
+# Link previews: the bio photo is portrait, so use the square thumbnail card
+twitter:
+  card: summary
 ---
 # Portfolio
 
